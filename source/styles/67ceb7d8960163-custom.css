@@ -1,0 +1,41 @@
+/* --- 1. ДЕСКТОП И ПЛАНШЕТ ГОРИЗОНТАЛЬНО (от 960px и шире) --- */
+/* Широкое меню, отступы по 20px */
+@media screen and (min-width: 960px) {
+    .fluid-content {
+        /* Оставляем твое текущее значение (300px или сколько настроено) */
+        width: calc(100vw - 300px) !important; 
+        max-width: calc(100vw - 300px) !important;
+    }
+    .fluid-content > .tn-atom {
+        width: 100% !important;
+        box-sizing: border-box !important;
+    }
+}
+/* --- 2. ПЛАНШЕТ ВЕРТИКАЛЬНО (от 640px до 959px) --- */
+/* Узкое меню (210px) + безопасные поля по 10px слева и справа */
+@media screen and (min-width: 640px) and (max-width: 959px) {
+    .fluid-content {
+        /* 100vw минус 210px (меню) минус 10px (слева) минус 10px (справа) = 230px */
+        width: calc(100vw - 230px) !important; 
+        max-width: calc(100vw - 230px) !important;
+    }
+    .fluid-content > .tn-atom {
+        width: 100% !important;
+        box-sizing: border-box !important;
+    }
+}
+/* --- 3. ТЕЛЕФОНЫ (до 639px включительно) --- */
+/* Меню спрятано, контент на весь экран с безопасными полями по 10px внутри */
+@media screen and (max-width: 639px) {
+    .fluid-content {
+        width: 100vw !important; 
+        max-width: 100vw !important;
+        left: 0 !important; /* Принудительно прибиваем к левому краю экрана */
+    }
+    .fluid-content > .tn-atom {
+        width: 100% !important;
+        padding-left: 10px !important;  /* Внутренний отступ 10px слева */
+        padding-right: 10px !important; /* Внутренний отступ 10px справа */
+        box-sizing: border-box !important;
+    }
+}

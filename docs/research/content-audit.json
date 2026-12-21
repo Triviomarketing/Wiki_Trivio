@@ -1,0 +1,200 @@
+{
+  "/": {
+    "title": "Главная страница",
+    "textNodes": 9,
+    "popups": 0,
+    "source": "home.html"
+  },
+  "/additional-services": {
+    "title": "Дополнительные услуги ",
+    "textNodes": 12,
+    "popups": 2,
+    "source": "additional-services.html"
+  },
+  "/aeroexpress": {
+    "title": "Аэроэкспресс",
+    "textNodes": 21,
+    "popups": 4,
+    "source": "aeroexpress.html"
+  },
+  "/airport-services": {
+    "title": "Услуги аэропортов",
+    "textNodes": 32,
+    "popups": 6,
+    "source": "airport-services.html"
+  },
+  "/analytics": {
+    "title": "Аналитика",
+    "textNodes": 22,
+    "popups": 5,
+    "source": "analytics.html"
+  },
+  "/approval-workflows": {
+    "title": "Схемы согласования",
+    "textNodes": 34,
+    "popups": 6,
+    "source": "approval-workflows.html"
+  },
+  "/automatic-per-diem-calculation": {
+    "title": "Автоматический расчет суточных",
+    "textNodes": 9,
+    "popups": 2,
+    "source": "automatic-per-diem-calculation.html"
+  },
+  "/book-all-services": {
+    "title": "Оформить все услуги",
+    "textNodes": 9,
+    "popups": 1,
+    "source": "book-all-services.html"
+  },
+  "/bus-tickets": {
+    "title": "Билет на автобус",
+    "textNodes": 21,
+    "popups": 5,
+    "source": "bus-tickets.html"
+  },
+  "/combined-routes": {
+    "title": "Комбинированные маршруты",
+    "textNodes": 21,
+    "popups": 4,
+    "source": "combined-routes.html"
+  },
+  "/dashboard": {
+    "title": "Рабочий стол",
+    "textNodes": 20,
+    "popups": 4,
+    "source": "dashboard.html"
+  },
+  "/departments": {
+    "title": "Отделы",
+    "textNodes": 15,
+    "popups": 3,
+    "source": "departments.html"
+  },
+  "/employees": {
+    "title": "Сотрудники",
+    "textNodes": 16,
+    "popups": 5,
+    "source": "employees.html"
+  },
+  "/finances": {
+    "title": "Финансы",
+    "textNodes": 26,
+    "popups": 6,
+    "source": "finances.html"
+  },
+  "/flights": {
+    "title": "Авиабилеты",
+    "textNodes": 59,
+    "popups": 13,
+    "source": "flights.html"
+  },
+  "/hotels": {
+    "title": "Отели",
+    "textNodes": 24,
+    "popups": 6,
+    "source": "hotels.html"
+  },
+  "/integrations": {
+    "title": "Интеграции",
+    "textNodes": 30,
+    "popups": 2,
+    "source": "integrations.html"
+  },
+  "/login": {
+    "title": "Вход в Trivio",
+    "textNodes": 12,
+    "popups": 3,
+    "source": "login.html"
+  },
+  "/max-bot": {
+    "title": "Max-бот ",
+    "textNodes": 22,
+    "popups": 1,
+    "source": "max-bot.html"
+  },
+  "/messenger": {
+    "title": "Мессенджер",
+    "textNodes": 15,
+    "popups": 4,
+    "source": "messenger.html"
+  },
+  "/other-settings": {
+    "title": "Другие настройки",
+    "textNodes": 32,
+    "popups": 11,
+    "source": "other-settings.html"
+  },
+  "/reports": {
+    "title": "Отчеты",
+    "textNodes": 16,
+    "popups": 7,
+    "source": "reports.html"
+  },
+  "/role-descriptions": {
+    "title": "Описание ролей ",
+    "textNodes": 25,
+    "popups": 0,
+    "source": "role-descriptions.html"
+  },
+  "/taxi": {
+    "title": "Яндекс.Такси",
+    "textNodes": 19,
+    "popups": 4,
+    "source": "taxi.html"
+  },
+  "/telegram-bot": {
+    "title": "Telegram-бот ",
+    "textNodes": 22,
+    "popups": 6,
+    "source": "telegram-bot.html"
+  },
+  "/train-tickets": {
+    "title": "Билеты на поезд",
+    "textNodes": 39,
+    "popups": 8,
+    "source": "train-tickets.html"
+  },
+  "/transfer": {
+    "title": "Трансфер",
+    "textNodes": 23,
+    "popups": 6,
+    "source": "transfer.html"
+  },
+  "/travel-plan": {
+    "title": "Travel Plan ",
+    "textNodes": 17,
+    "popups": 6,
+    "source": "travel-plan.html"
+  },
+  "/travel-policy": {
+    "title": "Тревел-политика",
+    "textNodes": 44,
+    "popups": 7,
+    "source": "travel-policy.html"
+  },
+  "/trips": {
+    "title": "Поездки",
+    "textNodes": 19,
+    "popups": 3,
+    "source": "trips.html"
+  },
+  "/vacation-mode": {
+    "title": "Режим «Отпуск» ",
+    "textNodes": 36,
+    "popups": 14,
+    "source": "vacation-mode.html"
+  },
+  "/wiki": {
+    "title": "Главная страница",
+    "textNodes": 9,
+    "popups": 0,
+    "source": "home.html"
+  },
+  "/your-profile": {
+    "title": "Ваш профиль",
+    "textNodes": 11,
+    "popups": 3,
+    "source": "your-profile.html"
+  }
+}

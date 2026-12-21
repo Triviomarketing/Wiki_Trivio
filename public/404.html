@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Wiki Trivio</title>
+  <script>
+    // Single-page app redirect for GitHub Pages (based on rafgraph/spa-github-pages).
+    // pathSegmentsToKeep is 0 for custom domains / user pages, and 1 for project pages (/repo/).
+    // The GitHub Actions workflow sets this automatically from steps.pages.outputs.base_path.
+    var pathSegmentsToKeep = 0;
+    var l = window.location;
+    l.replace(
+      l.protocol + '//' + l.hostname + (l.port ? ':' + l.port : '') +
+      l.pathname.split('/').slice(0, 1 + pathSegmentsToKeep).join('/') + '/?/' +
+      l.pathname.slice(1).split('/').slice(pathSegmentsToKeep).join('/').replace(/&/g, '~and~') +
+      (l.search ? '&' + l.search.slice(1).replace(/&/g, '~and~') : '') +
+      l.hash
+    );
+  </script>
+</head>
+<body></body>
+</html>

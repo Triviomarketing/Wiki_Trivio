@@ -1,0 +1,596 @@
+{
+  "origin": "https://wiki.trivio.ru",
+  "capturedAt": "2026-12-09T13:58:03Z",
+  "pages": [
+    {
+      "url": "https://wiki.trivio.ru/",
+      "path": "/",
+      "finalUrl": "https://wiki.trivio.ru/",
+      "title": "Главная страница",
+      "file": "source/pages/home.html",
+      "pageId": "118434166",
+      "bytes": 197238,
+      "sha256": "6ffbf5f9ad7bf1df42aef76509d8f53153880b7e8a11ec0fd4ead4b8c9d7d373"
+    },
+    {
+      "url": "https://wiki.trivio.ru/additional-services",
+      "path": "/additional-services",
+      "finalUrl": "https://wiki.trivio.ru/additional-services",
+      "title": "Дополнительные услуги",
+      "file": "source/pages/additional-services.html",
+      "pageId": "127384596",
+      "bytes": 284193,
+      "sha256": "aa6fa4893a833c4f7db4271f5326fab036a397b8b211ecc420ca358ee1abd50d"
+    },
+    {
+      "url": "https://wiki.trivio.ru/Aeroexpress",
+      "path": "/aeroexpress",
+      "finalUrl": "https://wiki.trivio.ru/Aeroexpress",
+      "title": "Аэроэкспресс",
+      "file": "source/pages/aeroexpress.html",
+      "pageId": "127374956",
+      "bytes": 466784,
+      "sha256": "8042b1632a232c2672edb1be760ee3b4b57b474b7b5a3b2e36f974579eb1ad89"
+    },
+    {
+      "url": "https://wiki.trivio.ru/airport-services",
+      "path": "/airport-services",
+      "finalUrl": "https://wiki.trivio.ru/airport-services",
+      "title": "Услуги аэропортов",
+      "file": "source/pages/airport-services.html",
+      "pageId": "127378196",
+      "bytes": 573623,
+      "sha256": "13f2ce4d2cf2671ff30f1436e1cede7df2ed07e175a01589e6b4d335bb5f3a79"
+    },
+    {
+      "url": "https://wiki.trivio.ru/Analytics",
+      "path": "/analytics",
+      "finalUrl": "https://wiki.trivio.ru/Analytics",
+      "title": "Аналитика",
+      "file": "source/pages/analytics.html",
+      "pageId": "127276626",
+      "bytes": 475440,
+      "sha256": "72954187edf3b8e99e8420e0e2f67ec0fac9bbee3c46904c7df736b2bfdfff35"
+    },
+    {
+      "url": "https://wiki.trivio.ru/Approval-Workflows",
+      "path": "/approval-workflows",
+      "finalUrl": "https://wiki.trivio.ru/Approval-Workflows",
+      "title": "Схемы согласования",
+      "file": "source/pages/approval-workflows.html",
+      "pageId": "127288116",
+      "bytes": 588349,
+      "sha256": "cf173b22ca1662eda4716334954b0d9ad5fb6724c8b78b3e6a076f49c74fd463"
+    },
+    {
+      "url": "https://wiki.trivio.ru/Automatic-Per-Diem-Calculation",
+      "path": "/automatic-per-diem-calculation",
+      "finalUrl": "https://wiki.trivio.ru/Automatic-Per-Diem-Calculation",
+      "title": "Автоматический расчет суточных",
+      "file": "source/pages/automatic-per-diem-calculation.html",
+      "pageId": "127294936",
+      "bytes": 287614,
+      "sha256": "a942041e88ff87c6211e926e42f2b9494d61ba481497401b97c6adf0be91f7a9"
+    },
+    {
+      "url": "https://wiki.trivio.ru/book-all-services",
+      "path": "/book-all-services",
+      "finalUrl": "https://wiki.trivio.ru/book-all-services",
+      "title": "Оформить все услуги",
+      "file": "source/pages/book-all-services.html",
+      "pageId": "384807409",
+      "bytes": 211165,
+      "sha256": "8361bfad1247b1b45a46ea2064c9dc0a57e27ccb7aaa4b76c1965f31c3b649e3"
+    },
+    {
+      "url": "https://wiki.trivio.ru/bus-tickets",
+      "path": "/bus-tickets",
+      "finalUrl": "https://wiki.trivio.ru/bus-tickets",
+      "title": "Билет на автобус",
+      "file": "source/pages/bus-tickets.html",
+      "pageId": "127361236",
+      "bytes": 481374,
+      "sha256": "68f750fe78709de552da7b973b785a3de7eb71c9ed50ac8a076b88515b6bfc09"
+    },
+    {
+      "url": "https://wiki.trivio.ru/combined-routes",
+      "path": "/combined-routes",
+      "finalUrl": "https://wiki.trivio.ru/combined-routes",
+      "title": "Комбинированные маршруты",
+      "file": "source/pages/combined-routes.html",
+      "pageId": "151676816",
+      "bytes": 423032,
+      "sha256": "b569617f0022d9db849d3167b5560717fe5d46ef0225215cea46146cdb303082"
+    },
+    {
+      "url": "https://wiki.trivio.ru/dashboard",
+      "path": "/dashboard",
+      "finalUrl": "https://wiki.trivio.ru/dashboard",
+      "title": "Рабочий стол",
+      "file": "source/pages/dashboard.html",
+      "pageId": "126454666",
+      "bytes": 406905,
+      "sha256": "9ba9ff09077d069ac0b899a023a54efb2939a663ce0d9c8f35ef59c59041cb0c"
+    },
+    {
+      "url": "https://wiki.trivio.ru/Departments",
+      "path": "/departments",
+      "finalUrl": "https://wiki.trivio.ru/Departments",
+      "title": "Отделы",
+      "file": "source/pages/departments.html",
+      "pageId": "127275076",
+      "bytes": 337889,
+      "sha256": "310790ba04c5ad2240c4811052b13c3c5333670b971a10107b1fc3ab6d1b077c"
+    },
+    {
+      "url": "https://wiki.trivio.ru/Employees",
+      "path": "/employees",
+      "finalUrl": "https://wiki.trivio.ru/Employees",
+      "title": "Сотрудники",
+      "file": "source/pages/employees.html",
+      "pageId": "127272746",
+      "bytes": 451880,
+      "sha256": "32766543b4c8859e4c27dc6314613542177d99b46a927a0269aa09544bf0801e"
+    },
+    {
+      "url": "https://wiki.trivio.ru/finances",
+      "path": "/finances",
+      "finalUrl": "https://wiki.trivio.ru/finances",
+      "title": "Финансы",
+      "file": "source/pages/finances.html",
+      "pageId": "127309996",
+      "bytes": 520160,
+      "sha256": "de2f34812ebd055e23b83c4066dc422537bebda3f02307c6731708085a8e55bb"
+    },
+    {
+      "url": "https://wiki.trivio.ru/Flights",
+      "path": "/flights",
+      "finalUrl": "https://wiki.trivio.ru/Flights",
+      "title": "Авиабилеты",
+      "file": "source/pages/flights.html",
+      "pageId": "127314596",
+      "bytes": 1031693,
+      "sha256": "2f65018619d4be12d6be30254c60ee0fa22bfe5563ac4c296043e40e15a836a6"
+    },
+    {
+      "url": "https://wiki.trivio.ru/Hotels",
+      "path": "/hotels",
+      "finalUrl": "https://wiki.trivio.ru/Hotels",
+      "title": "Отели",
+      "file": "source/pages/hotels.html",
+      "pageId": "127353186",
+      "bytes": 568924,
+      "sha256": "d458d66e4aed1cd04896b1117bd5258389700a3b7a41408049532ea7a6c1a319"
+    },
+    {
+      "url": "https://wiki.trivio.ru/Integrations",
+      "path": "/integrations",
+      "finalUrl": "https://wiki.trivio.ru/Integrations",
+      "title": "Интеграции",
+      "file": "source/pages/integrations.html",
+      "pageId": "127303626",
+      "bytes": 464689,
+      "sha256": "9f983b4744c0d5f7443845c300188f4e641af6dca9ab84fe042b56d29da5160d"
+    },
+    {
+      "url": "https://wiki.trivio.ru/login",
+      "path": "/login",
+      "finalUrl": "https://wiki.trivio.ru/login",
+      "title": "Вход в Trivio",
+      "file": "source/pages/login.html",
+      "pageId": "127257366",
+      "bytes": 343752,
+      "sha256": "d1b698bfd45a9527e5d1261d7841e51b437f7c766ebddd30ddb84412f717422f"
+    },
+    {
+      "url": "https://wiki.trivio.ru/MAX-Bot",
+      "path": "/max-bot",
+      "finalUrl": "https://wiki.trivio.ru/MAX-Bot",
+      "title": "Max-бот",
+      "file": "source/pages/max-bot.html",
+      "pageId": "151681106",
+      "bytes": 342741,
+      "sha256": "580f607b2c2ee107adc15813e5e1efb0d57f0b19067090f93705c36f7852a1cd"
+    },
+    {
+      "url": "https://wiki.trivio.ru/Messenger",
+      "path": "/messenger",
+      "finalUrl": "https://wiki.trivio.ru/Messenger",
+      "title": "Мессенджер",
+      "file": "source/pages/messenger.html",
+      "pageId": "127265806",
+      "bytes": 402931,
+      "sha256": "f4490c34470980e5aaff8f58971102abcfc4e92ae96f17235a33ade6fe9df70c"
+    },
+    {
+      "url": "https://wiki.trivio.ru/Other-Settings",
+      "path": "/other-settings",
+      "finalUrl": "https://wiki.trivio.ru/Other-Settings",
+      "title": "Другие настройки",
+      "file": "source/pages/other-settings.html",
+      "pageId": "127297216",
+      "bytes": 745107,
+      "sha256": "1d0a027de31e9d4929efb93608eecdb566b3efa37f000896eff34c5f3bd9bec7"
+    },
+    {
+      "url": "https://wiki.trivio.ru/Reports",
+      "path": "/reports",
+      "finalUrl": "https://wiki.trivio.ru/Reports",
+      "title": "Отчеты",
+      "file": "source/pages/reports.html",
+      "pageId": "127271156",
+      "bytes": 441960,
+      "sha256": "84a32527b1245bc341bcbb76e12e5ad488db84d317294dc64f0f9680348bbf1f"
+    },
+    {
+      "url": "https://wiki.trivio.ru/Role-Descriptions",
+      "path": "/role-descriptions",
+      "finalUrl": "https://wiki.trivio.ru/Role-Descriptions",
+      "title": "Описание ролей",
+      "file": "source/pages/role-descriptions.html",
+      "pageId": "124607966",
+      "bytes": 902258,
+      "sha256": "0ca953eca92ba75bcd9edb984696584954f694709741e75f38666c7c26a57434"
+    },
+    {
+      "url": "https://wiki.trivio.ru/Taxi",
+      "path": "/taxi",
+      "finalUrl": "https://wiki.trivio.ru/Taxi",
+      "title": "Яндекс.Такси",
+      "file": "source/pages/taxi.html",
+      "pageId": "127369446",
+      "bytes": 399823,
+      "sha256": "1cf4edce1b5851fc5a05dc59aa7565a2eff5057a1f4f2e06ef4985afd7d0c676"
+    },
+    {
+      "url": "https://wiki.trivio.ru/Telegram-Bot",
+      "path": "/telegram-bot",
+      "finalUrl": "https://wiki.trivio.ru/Telegram-Bot",
+      "title": "Telegram-бот",
+      "file": "source/pages/telegram-bot.html",
+      "pageId": "127393236",
+      "bytes": 534397,
+      "sha256": "c33277818246584b00599acecbbede967d5efddc88f1906cf2cbf2f5d250b3be"
+    },
+    {
+      "url": "https://wiki.trivio.ru/train-tickets",
+      "path": "/train-tickets",
+      "finalUrl": "https://wiki.trivio.ru/train-tickets",
+      "title": "Билеты на поезд",
+      "file": "source/pages/train-tickets.html",
+      "pageId": "127347596",
+      "bytes": 719808,
+      "sha256": "1839dc5fc2a603eca8b14b1819c27788168e8821e71668a35bbc1329194ee1a2"
+    },
+    {
+      "url": "https://wiki.trivio.ru/Transfer",
+      "path": "/transfer",
+      "finalUrl": "https://wiki.trivio.ru/Transfer",
+      "title": "Трансфер",
+      "file": "source/pages/transfer.html",
+      "pageId": "127365896",
+      "bytes": 512149,
+      "sha256": "cee93c05fe635e7ab187a00b1372dfbeae49699f89282f74174abc1332e68666"
+    },
+    {
+      "url": "https://wiki.trivio.ru/Travel-Plan",
+      "path": "/travel-plan",
+      "finalUrl": "https://wiki.trivio.ru/Travel-Plan",
+      "title": "Travel Plan",
+      "file": "source/pages/travel-plan.html",
+      "pageId": "127386356",
+      "bytes": 474981,
+      "sha256": "3fb96d90c0106749e0a2aba7e4000e82b14e11dff841ae1b55c84909b0158a84"
+    },
+    {
+      "url": "https://wiki.trivio.ru/Travel-Policy",
+      "path": "/travel-policy",
+      "finalUrl": "https://wiki.trivio.ru/Travel-Policy",
+      "title": "Тревел-политика",
+      "file": "source/pages/travel-policy.html",
+      "pageId": "127283816",
+      "bytes": 808717,
+      "sha256": "b0c64edbf334faa82904337ad82c29108d2b21d615e09c144a9e4fc387f2c810"
+    },
+    {
+      "url": "https://wiki.trivio.ru/Trips",
+      "path": "/trips",
+      "finalUrl": "https://wiki.trivio.ru/Trips",
+      "title": "Поездки",
+      "file": "source/pages/trips.html",
+      "pageId": "127268086",
+      "bytes": 355469,
+      "sha256": "8fbb8a9bd5d41b35396e6688866ff14dae5dcf6b547203ef3a7cc76e70159e62"
+    },
+    {
+      "url": "https://wiki.trivio.ru/Vacation-Mode",
+      "path": "/vacation-mode",
+      "finalUrl": "https://wiki.trivio.ru/Vacation-Mode",
+      "title": "Режим «Отпуск»",
+      "file": "source/pages/vacation-mode.html",
+      "pageId": "127388306",
+      "bytes": 876386,
+      "sha256": "9da5e2ba97cd6ffeee6a3cc0db721f87d245572680c0125a0a78ef6bb299aa13"
+    },
+    {
+      "url": "https://wiki.trivio.ru/wiki",
+      "path": "/wiki",
+      "finalUrl": "https://wiki.trivio.ru/wiki",
+      "title": "Главная страница",
+      "file": "source/pages/wiki.html",
+      "pageId": "118434166",
+      "bytes": 197238,
+      "sha256": "6ffbf5f9ad7bf1df42aef76509d8f53153880b7e8a11ec0fd4ead4b8c9d7d373"
+    },
+    {
+      "url": "https://wiki.trivio.ru/Your-Profile",
+      "path": "/your-profile",
+      "finalUrl": "https://wiki.trivio.ru/Your-Profile",
+      "title": "Ваш профиль",
+      "file": "source/pages/your-profile.html",
+      "pageId": "127263196",
+      "bytes": 333404,
+      "sha256": "7852b2b071d0261a6535298dacc029cf88158ade8bd2450f8593c8d91e12bf29"
+    }
+  ],
+  "redirects": [],
+  "failures": [
+    {
+      "url": "https://wiki.trivio.ru/main",
+      "stage": "page",
+      "error": "404 Client Error: Not Found for url: https://wiki.trivio.ru/main"
+    },
+    {
+      "url": "https://cdnv.boomstream.com/balancer/3wUsyGvS-pYCCMPgF.mp4",
+      "stage": "asset",
+      "error": "HTTPSConnectionPool(host='m1.boomstream.com', port=443): Max retries exceeded with url: /vod/size:3836717/duration:27585/fragment:0/hash:1d4ae34b33a8b456146d1dc614877f15/id:57909.62837.1545824.107407972.1642167.pseudo-mp4/time:1796824491/m41/2026/03/03/kdnsCcAj.mp4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='m1.boomstream.com', port=443) at 0x10774bc50>, 'Connection to m1.boomstream.com timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://cdnv.boomstream.com/balancer/6aUpHEmi-pYCCMPgF.mp4",
+      "stage": "asset",
+      "error": "HTTPSConnectionPool(host='m16.boomstream.com', port=443): Max retries exceeded with url: /vod/size:13548225/duration:222308/fragment:0/hash:a72a6946380f9c4f2e3836388ec394a2/id:57909.62837.1545821.107407954.1642167.pseudo-mp4/time:1796824491/m66/2026/03/03/26zpABNk.mp4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='m16.boomstream.com', port=443) at 0x10774bed0>, 'Connection to m16.boomstream.com timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://cdnv.boomstream.com/balancer/03RRSEms-pYCCMPgF.mp4",
+      "stage": "asset",
+      "error": "HTTPSConnectionPool(host='m16.boomstream.com', port=443): Max retries exceeded with url: /vod/size:14045140/duration:217710/fragment:0/hash:7155d3fc48dae42de98da7afe24712f3/id:57909.62837.1545825.107407978.1642167.pseudo-mp4/time:1796824491/m66/2026/03/03/vESjOwBM.mp4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='m16.boomstream.com', port=443) at 0x10774bd90>, 'Connection to m16.boomstream.com timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://cdnv.boomstream.com/balancer/9lx7KNfg-pYCCMPgF.mp4",
+      "stage": "asset",
+      "error": "HTTPSConnectionPool(host='m10.boomstream.com', port=443): Max retries exceeded with url: /vod/size:10542748/duration:138901/fragment:0/hash:9ba8f03bd3778093f0df1432380d1558/id:57909.62837.1545846.107408194.1642167.pseudo-mp4/time:1796824491/m58/2026/03/03/5bZqJPgT.mp4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='m10.boomstream.com', port=443) at 0x1076f8050>, 'Connection to m10.boomstream.com timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://cdnv.boomstream.com/balancer/83xVViTW-pYCCMPgF.mp4",
+      "stage": "asset",
+      "error": "HTTPSConnectionPool(host='m2.boomstream.com', port=443): Max retries exceeded with url: /vod/size:24723649/duration:301767/fragment:0/hash:0590813623336306620434ad4419d712/id:57909.62837.1545829.107408038.1642167.pseudo-mp4/time:1796824491/m43/2026/03/03/Mge1hQvl.mp4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='m2.boomstream.com', port=443) at 0x1076f8190>, 'Connection to m2.boomstream.com timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://cdnv.boomstream.com/balancer/9JAYYDvP-pYCCMPgF.mp4",
+      "stage": "asset",
+      "error": "HTTPSConnectionPool(host='m3.boomstream.com', port=443): Max retries exceeded with url: /vod/size:5415596/duration:63506/fragment:0/hash:5361b33d4b0ea7ac1aa073c29b292b72/id:57909.62837.1545845.107408182.1642167.pseudo-mp4/time:1796824491/m45/2026/03/03/JBZ1udMb.mp4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='m3.boomstream.com', port=443) at 0x1076f82d0>, 'Connection to m3.boomstream.com timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://cdnv.boomstream.com/balancer/Hwc8HLli-pYCCMPgF.mp4",
+      "stage": "asset",
+      "error": "HTTPSConnectionPool(host='m4.boomstream.com', port=443): Max retries exceeded with url: /vod/size:10705910/duration:106811/fragment:0/hash:c286b9bafa2009fc636e34cc7a957c9f/id:57909.62837.1545835.107408071.1642167.pseudo-mp4/time:1796824492/m49/2026/03/03/ZAiFX0Rh.mp4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='m4.boomstream.com', port=443) at 0x1076f8410>, 'Connection to m4.boomstream.com timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://cdnv.boomstream.com/balancer/OvllUSEK-pYCCMPgF.mp4",
+      "stage": "asset",
+      "error": "HTTPSConnectionPool(host='m16.boomstream.com', port=443): Max retries exceeded with url: /vod/size:32944857/duration:304250/fragment:0/hash:238013153660b8e62c53ece0b359af37/id:57909.62837.1545836.107408080.1642167.pseudo-mp4/time:1796824492/m66/2026/03/03/HlQbYNIb.mp4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='m16.boomstream.com', port=443) at 0x1076f8550>, 'Connection to m16.boomstream.com timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://cdnv.boomstream.com/balancer/HJqYCpeu-pYCCMPgF.mp4",
+      "stage": "asset",
+      "error": "HTTPSConnectionPool(host='m10.boomstream.com', port=443): Max retries exceeded with url: /vod/size:4945055/duration:87168/fragment:0/hash:ab19542bc779955265b084c16b4cffc7/id:57909.62837.1545921.107411428.1642167.pseudo-mp4/time:1796824492/m58/2026/03/03/AMJWRbMW.mp4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='m10.boomstream.com', port=443) at 0x1076f8690>, 'Connection to m10.boomstream.com timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://cdnv.boomstream.com/balancer/KNaDfSZp-pYCCMPgF.mp4",
+      "stage": "asset",
+      "error": "HTTPSConnectionPool(host='m10.boomstream.com', port=443): Max retries exceeded with url: /vod/size:3752067/duration:47553/fragment:0/hash:379a0685ac7c27c92e6061efed9d0c54/id:57909.62837.1545839.107408151.1642167.pseudo-mp4/time:1796824492/m58/2026/03/03/4192EvNb.mp4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='m10.boomstream.com', port=443) at 0x1076f87d0>, 'Connection to m10.boomstream.com timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://cdnv.boomstream.com/balancer/Jz1F51cF-pYCCMPgF.mp4",
+      "stage": "asset",
+      "error": "HTTPSConnectionPool(host='m4.boomstream.com', port=443): Max retries exceeded with url: /vod/size:35249161/duration:275202/fragment:0/hash:ba52c83967e23c0c6a187a51d61ba550/id:57909.62837.1545831.107408044.1642167.pseudo-mp4/time:1796824492/m49/2026/03/03/AufZyQTF.mp4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='m4.boomstream.com', port=443) at 0x1076f8910>, 'Connection to m4.boomstream.com timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://cdnv.boomstream.com/balancer/RvSuwYaz-pYCCMPgF.mp4",
+      "stage": "asset",
+      "error": "HTTPSConnectionPool(host='m10.boomstream.com', port=443): Max retries exceeded with url: /vod/size:4162195/duration:59048/fragment:0/hash:e2362c5b58440245f614ff31717fec4b/id:57909.62837.1545925.107411661.1642167.pseudo-mp4/time:1796824492/m68/2026/03/03/wKpPTvBo.mp4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='m10.boomstream.com', port=443) at 0x1076f8a50>, 'Connection to m10.boomstream.com timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://cdnv.boomstream.com/balancer/Y200iQcW-pYCCMPgF.mp4",
+      "stage": "asset",
+      "error": "HTTPSConnectionPool(host='m9.boomstream.com', port=443): Max retries exceeded with url: /vod/size:7107792/duration:61370/fragment:0/hash:6ac2e1364da684bc426d2f6fc7d4fa61/id:57909.62837.1545833.107408056.1642167.pseudo-mp4/time:1796824538/m41/2026/03/03/itim0e1J.mp4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='m9.boomstream.com', port=443) at 0x10776c410>, 'Connection to m9.boomstream.com timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://cdnv.boomstream.com/balancer/VIGaFWsq-pYCCMPgF.mp4",
+      "stage": "asset",
+      "error": "HTTPSConnectionPool(host='m10.boomstream.com', port=443): Max retries exceeded with url: /vod/size:6926949/duration:96479/fragment:0/hash:17bfa72a45d1cc4367b80c458f126f5f/id:57909.62837.1545844.107408176.1642167.pseudo-mp4/time:1796824555/m59/2026/03/03/biC0bE71.mp4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='m10.boomstream.com', port=443) at 0x10776c550>, 'Connection to m10.boomstream.com timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://cdnv.boomstream.com/balancer/WroABeZ9-pYCCMPgF.mp4",
+      "stage": "asset",
+      "error": "HTTPSConnectionPool(host='m2.boomstream.com', port=443): Max retries exceeded with url: /vod/size:4255916/duration:42446/fragment:0/hash:d1ceded3c0f849fef46d79a3f885d806/id:57909.62837.1545841.107408188.1642167.pseudo-mp4/time:1796824555/m43/2026/03/03/GQHw0g5X.mp4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='m2.boomstream.com', port=443) at 0x10776c7d0>, 'Connection to m2.boomstream.com timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://cdnv.boomstream.com/balancer/eYSM1QCO-pYCCMPgF.mp4",
+      "stage": "asset",
+      "error": "HTTPSConnectionPool(host='m3.boomstream.com', port=443): Max retries exceeded with url: /vod/size:60660584/duration:215852/fragment:0/hash:4878d1f4ad43755169126a9b7c379f95/id:57909.62837.1545847.107408202.1642167.pseudo-mp4/time:1796824555/m45/2026/03/03/SmZtYigQ.mp4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='m3.boomstream.com', port=443) at 0x10776c910>, 'Connection to m3.boomstream.com timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://cdnv.boomstream.com/balancer/iiLqsBYY-pYCCMPgF.mp4",
+      "stage": "asset",
+      "error": "HTTPSConnectionPool(host='m2.boomstream.com', port=443): Max retries exceeded with url: /vod/size:1668512/duration:35015/fragment:0/hash:5e224b447657d0e45e82c77944c99da7/id:57909.62837.1545837.107408139.1642167.pseudo-mp4/time:1796824555/m43/2026/03/03/5eAaIgqw.mp4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='m2.boomstream.com', port=443) at 0x10776ca50>, 'Connection to m2.boomstream.com timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://cdnv.boomstream.com/balancer/eJxMwAfS-pYCCMPgF.mp4",
+      "stage": "asset",
+      "error": "HTTPSConnectionPool(host='m10.boomstream.com', port=443): Max retries exceeded with url: /vod/size:12976095/duration:195650/fragment:0/hash:a60ee506dac4fcea76a7569d2b35b66b/id:57909.62837.1545820.107407948.1642167.pseudo-mp4/time:1796824555/m58/2026/03/03/LzTMxbMZ.mp4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='m10.boomstream.com', port=443) at 0x10776c690>, 'Connection to m10.boomstream.com timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://cdnv.boomstream.com/balancer/kFYHMNd3-pYCCMPgF.mp4",
+      "stage": "asset",
+      "error": "HTTPSConnectionPool(host='m2.boomstream.com', port=443): Max retries exceeded with url: /vod/size:1147920/duration:19876/fragment:0/hash:2bc681d035be4b592efad495d05e304d/id:57909.62837.1545916.107411057.1642167.pseudo-mp4/time:1796824556/m43/2026/03/03/aG6CEkAV.mp4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='m2.boomstream.com', port=443) at 0x10776cb90>, 'Connection to m2.boomstream.com timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://cdnv.boomstream.com/balancer/pOmXb9Nw-pYCCMPgF.mp4",
+      "stage": "asset",
+      "error": "HTTPSConnectionPool(host='m2.boomstream.com', port=443): Max retries exceeded with url: /vod/size:7809496/duration:101610/fragment:0/hash:7f121ba7318e699082905811a9f53616/id:57909.62837.1545926.107411667.1642167.pseudo-mp4/time:1796824556/m43/2026/03/03/oCcjjyX3.mp4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='m2.boomstream.com', port=443) at 0x10776ccd0>, 'Connection to m2.boomstream.com timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://cdnv.boomstream.com/balancer/qBV7iRQ2-pYCCMPgF.mp4",
+      "stage": "asset",
+      "error": "HTTPSConnectionPool(host='m2.boomstream.com', port=443): Max retries exceeded with url: /vod/size:9348839/duration:155620/fragment:0/hash:14c46bc6dae3e4ea96097461cc1bdf02/id:57909.62837.1545818.107407936.1642167.pseudo-mp4/time:1796824556/m43/2026/03/03/T6tQug6F.mp4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='m2.boomstream.com', port=443) at 0x10776ce10>, 'Connection to m2.boomstream.com timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://cdnv.boomstream.com/balancer/kmfVVNf0-pYCCMPgF.mp4",
+      "stage": "asset",
+      "error": "HTTPSConnectionPool(host='m7.boomstream.com', port=443): Max retries exceeded with url: /vod/size:3134701/duration:48019/fragment:0/hash:78027596e31b4103f15ef0cedbfde2f2/id:57909.62837.1545822.107407960.1642167.pseudo-mp4/time:1796824556/m55/2026/03/03/mlKEXjxn.mp4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='m7.boomstream.com', port=443) at 0x10776d090>, 'Connection to m7.boomstream.com timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://cdnv.boomstream.com/balancer/jfpiB2NY-pYCCMPgF.mp4",
+      "stage": "asset",
+      "error": "HTTPSConnectionPool(host='m17.boomstream.com', port=443): Max retries exceeded with url: /vod/size:19919356/duration:291968/fragment:0/hash:ed58896bb66a5e472eec48c48b4a6e38/id:57909.62837.1545828.107408026.1642167.pseudo-mp4/time:1796824556/m67/2026/03/03/lvaekblk.mp4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='m17.boomstream.com', port=443) at 0x10776cf50>, 'Connection to m17.boomstream.com timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://cdnv.boomstream.com/balancer/q6cJFbH9-pYCCMPgF.mp4",
+      "stage": "asset",
+      "error": "HTTPSConnectionPool(host='m4.boomstream.com', port=443): Max retries exceeded with url: /vod/size:4827997/duration:71076/fragment:0/hash:ef7c89e27deccc0b9d0285ab16a25866/id:57909.62837.1545819.107407942.1642167.pseudo-mp4/time:1796824556/m49/2026/03/03/sBZDCsSX.mp4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='m4.boomstream.com', port=443) at 0x10776d1d0>, 'Connection to m4.boomstream.com timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://cdnv.boomstream.com/balancer/t5sXLAaW-pYCCMPgF.mp4",
+      "stage": "asset",
+      "error": "HTTPSConnectionPool(host='m17.boomstream.com', port=443): Max retries exceeded with url: /vod/size:3133345/duration:48019/fragment:0/hash:c9c719b1413980a0c04078b4fdbd5062/id:57909.62837.1545827.107407990.1642167.pseudo-mp4/time:1796824619/m67/2026/03/03/55ImDbie.mp4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='m17.boomstream.com', port=443) at 0x10776cf50>, 'Connection to m17.boomstream.com timed out. (connect timeout=15)'))"
+    },
+    {
+      "url": "https://cdnv.boomstream.com/balancer/wQD61IQR-pYCCMPgF.mp4",
+      "stage": "asset",
+      "error": "HTTPSConnectionPool(host='m3.boomstream.com', port=443): Max retries exceeded with url: /vod/size:1975711/duration:33273/fragment:0/hash:9545f23ed75ebf3539039b91fde74b31/id:57909.62837.1545838.107408145.1642167.pseudo-mp4/time:1796824619/m45/2026/03/03/854aLT3I.mp4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='m3.boomstream.com', port=443) at 0x10776e710>, 'Connection to m3.boomstream.com timed out. (connect timeout=15)'))"
+    }
+  ],
+  "videoEmbeds": [],
+  "styles": {
+    "https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css": "source/styles/1c76ca73d9fa83-slick-theme.min.css",
+    "https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css": "source/styles/233f595036f526-slick.min.css",
+    "https://static.tildacdn.com/css/tilda-animation-2.0.min.css": "source/styles/8e325ae34bc30a-tilda-animation-2.0.min.css",
+    "https://static.tildacdn.com/css/tilda-grid-3.0.min.css": "source/styles/55fa348d4437c1-tilda-grid-3.0.min.css",
+    "https://static.tildacdn.com/css/tilda-menu-widgeticons-1.0.min.css": "source/styles/0b1e4e40a1d70e-tilda-menu-widgeticons-1.0.min.css",
+    "https://static.tildacdn.com/css/tilda-menusub-1.0.min.css": "source/styles/8213bc4cc5338f-tilda-menusub-1.0.min.css",
+    "https://static.tildacdn.com/css/tilda-popup-1.1.min.css": "source/styles/8004c4ed69143b-tilda-popup-1.1.min.css",
+    "https://static.tildacdn.com/css/tilda-zero-video-1.0.min.css": "source/styles/70b8de01485401-tilda-zero-video-1.0.min.css",
+    "https://static.tildacdn.com/ws/project7733990/custom.css?t=1796303253": "source/styles/8197edbea60298-custom.css",
+    "https://static.tildacdn.com/ws/project7733990/tilda-blocks-page118434166.min.css?t=1796303253": "source/styles/1a69c7bd4c939a-tilda-blocks-page118434166.min.css",
+    "https://static.tildacdn.com/ws/project7733990/tilda-blocks-page124607966.min.css?t=1795685444": "source/styles/8ed586d073f8cc-tilda-blocks-page124607966.min.css",
+    "https://static.tildacdn.com/ws/project7733990/tilda-blocks-page126454666.min.css?t=1796303253": "source/styles/990a441da7f7dc-tilda-blocks-page126454666.min.css",
+    "https://static.tildacdn.com/ws/project7733990/tilda-blocks-page127257366.min.css?t=1796303253": "source/styles/0c7f2a41a7cd74-tilda-blocks-page127257366.min.css",
+    "https://static.tildacdn.com/ws/project7733990/tilda-blocks-page127263196.min.css?t=1796303253": "source/styles/7290d0277bc067-tilda-blocks-page127263196.min.css",
+    "https://static.tildacdn.com/ws/project7733990/tilda-blocks-page127265806.min.css?t=1796303253": "source/styles/78952d293e5679-tilda-blocks-page127265806.min.css",
+    "https://static.tildacdn.com/ws/project7733990/tilda-blocks-page127268086.min.css?t=1796303253": "source/styles/695f16fc6cb96a-tilda-blocks-page127268086.min.css",
+    "https://static.tildacdn.com/ws/project7733990/tilda-blocks-page127271156.min.css?t=1796303253": "source/styles/21ebbdf1ff1439-tilda-blocks-page127271156.min.css",
+    "https://static.tildacdn.com/ws/project7733990/tilda-blocks-page127272746.min.css?t=1796303253": "source/styles/fe33bb7df818a1-tilda-blocks-page127272746.min.css",
+    "https://static.tildacdn.com/ws/project7733990/tilda-blocks-page127275076.min.css?t=1796303253": "source/styles/a70dae5aaa8862-tilda-blocks-page127275076.min.css",
+    "https://static.tildacdn.com/ws/project7733990/tilda-blocks-page127276626.min.css?t=1796303253": "source/styles/90d92254c73395-tilda-blocks-page127276626.min.css",
+    "https://static.tildacdn.com/ws/project7733990/tilda-blocks-page127283816.min.css?t=1796303253": "source/styles/c86fc4926a875d-tilda-blocks-page127283816.min.css",
+    "https://static.tildacdn.com/ws/project7733990/tilda-blocks-page127288116.min.css?t=1796303253": "source/styles/62effa80d583bd-tilda-blocks-page127288116.min.css",
+    "https://static.tildacdn.com/ws/project7733990/tilda-blocks-page127294936.min.css?t=1796303253": "source/styles/4941c53c818188-tilda-blocks-page127294936.min.css",
+    "https://static.tildacdn.com/ws/project7733990/tilda-blocks-page127297216.min.css?t=1796303253": "source/styles/3a9d89c680909c-tilda-blocks-page127297216.min.css",
+    "https://static.tildacdn.com/ws/project7733990/tilda-blocks-page127303626.min.css?t=1796303253": "source/styles/c5bf99d852a8bb-tilda-blocks-page127303626.min.css",
+    "https://static.tildacdn.com/ws/project7733990/tilda-blocks-page127309996.min.css?t=1796303253": "source/styles/3c7181a67076c0-tilda-blocks-page127309996.min.css",
+    "https://static.tildacdn.com/ws/project7733990/tilda-blocks-page127314596.min.css?t=1796303253": "source/styles/d0633f5a4a64a7-tilda-blocks-page127314596.min.css",
+    "https://static.tildacdn.com/ws/project7733990/tilda-blocks-page127347596.min.css?t=1795685444": "source/styles/606d881f726569-tilda-blocks-page127347596.min.css",
+    "https://static.tildacdn.com/ws/project7733990/tilda-blocks-page127353186.min.css?t=1795685444": "source/styles/4050234a51a10a-tilda-blocks-page127353186.min.css",
+    "https://static.tildacdn.com/ws/project7733990/tilda-blocks-page127361236.min.css?t=1795685444": "source/styles/470e6fbd8c45ee-tilda-blocks-page127361236.min.css",
+    "https://static.tildacdn.com/ws/project7733990/tilda-blocks-page127365896.min.css?t=1795685444": "source/styles/a846e90239ac08-tilda-blocks-page127365896.min.css",
+    "https://static.tildacdn.com/ws/project7733990/tilda-blocks-page127369446.min.css?t=1795685444": "source/styles/8e3b76e44f620a-tilda-blocks-page127369446.min.css",
+    "https://static.tildacdn.com/ws/project7733990/tilda-blocks-page127374956.min.css?t=1795685444": "source/styles/1a8d6920ac2c09-tilda-blocks-page127374956.min.css",
+    "https://static.tildacdn.com/ws/project7733990/tilda-blocks-page127378196.min.css?t=1795685444": "source/styles/e8a073a94d63fe-tilda-blocks-page127378196.min.css",
+    "https://static.tildacdn.com/ws/project7733990/tilda-blocks-page127384596.min.css?t=1795685444": "source/styles/77bb33e482521d-tilda-blocks-page127384596.min.css",
+    "https://static.tildacdn.com/ws/project7733990/tilda-blocks-page127386356.min.css?t=1795685444": "source/styles/218cd95a4f0891-tilda-blocks-page127386356.min.css",
+    "https://static.tildacdn.com/ws/project7733990/tilda-blocks-page127388306.min.css?t=1795685444": "source/styles/030c397b9b7491-tilda-blocks-page127388306.min.css",
+    "https://static.tildacdn.com/ws/project7733990/tilda-blocks-page127393236.min.css?t=1795685444": "source/styles/dac0ad6c0959d1-tilda-blocks-page127393236.min.css",
+    "https://static.tildacdn.com/ws/project7733990/tilda-blocks-page151676816.min.css?t=1795685444": "source/styles/3d032f99da5072-tilda-blocks-page151676816.min.css",
+    "https://static.tildacdn.com/ws/project7733990/tilda-blocks-page151681106.min.css?t=1795685444": "source/styles/9a8c72e865a5bb-tilda-blocks-page151681106.min.css",
+    "https://static.tildacdn.com/ws/project7733990/tilda-blocks-page384807409.min.css?t=1795685444": "source/styles/6c82f3a3c70949-tilda-blocks-page384807409.min.css",
+    "https://wiki.trivio.ru/custom.css?t=1795685444": "source/styles/67ceb7d8960163-custom.css"
+  },
+  "assetSummary": {
+    "downloaded": 815,
+    "bytes": 20311939
+  },
+  "videoAssets": [
+    "https://cdnv.boomstream.com/balancer/03RRSEms-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/3wUsyGvS-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/6aUpHEmi-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/83xVViTW-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/9JAYYDvP-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/9lx7KNfg-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/HJqYCpeu-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/Hwc8HLli-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/Jz1F51cF-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/KNaDfSZp-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/OvllUSEK-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/RvSuwYaz-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/VIGaFWsq-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/WroABeZ9-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/Y200iQcW-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/eJxMwAfS-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/eYSM1QCO-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/iiLqsBYY-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/jfpiB2NY-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/kFYHMNd3-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/kmfVVNf0-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/pOmXb9Nw-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/q6cJFbH9-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/qBV7iRQ2-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/t5sXLAaW-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/wQD61IQR-pYCCMPgF.mp4"
+  ],
+  "localFonts": [
+    "/assets/tt-neoris-variable.woff2",
+    "/assets/tt-neoris-regular.woff"
+  ],
+  "fontSource": "/Users/artem/Documents/ChatGPT/Trivio website/fonts",
+  "notes": [
+    "/wiki is byte-identical to /; /main is an original 404 and can be treated as a local home alias.",
+    "All 815 image/font/style dependency assets captured successfully. 26 Boomstream video balancer URLs redirect to hosts unreachable from this machine; original URLs retained for remote playback.",
+    "Neoris font endpoint timed out; existing local TT Neoris font binaries supplied instead."
+  ],
+  "localVideoAssets": [
+    "https://cdnv.boomstream.com/balancer/OvllUSEK-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/Y200iQcW-pYCCMPgF.mp4"
+  ],
+  "remoteVideoAssets": [
+    "https://cdnv.boomstream.com/balancer/03RRSEms-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/3wUsyGvS-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/6aUpHEmi-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/83xVViTW-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/9JAYYDvP-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/9lx7KNfg-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/HJqYCpeu-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/Hwc8HLli-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/Jz1F51cF-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/KNaDfSZp-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/RvSuwYaz-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/VIGaFWsq-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/WroABeZ9-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/eJxMwAfS-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/eYSM1QCO-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/iiLqsBYY-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/jfpiB2NY-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/kFYHMNd3-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/kmfVVNf0-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/pOmXb9Nw-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/q6cJFbH9-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/qBV7iRQ2-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/t5sXLAaW-pYCCMPgF.mp4",
+    "https://cdnv.boomstream.com/balancer/wQD61IQR-pYCCMPgF.mp4"
+  ],
+  "migrationNotes": [
+    "32 unique pages, /wiki aliases root; /main source404 mapped to root.",
+    "All images local, Neoris local. Two MP4 videos saved;24 retained as original URLs because media origin TCP connection times out and alternateCDN gives404.",
+    "Two original video buttons have no source video: combined-routes and max-bot."
+  ]
+}

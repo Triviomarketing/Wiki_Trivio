@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0055fe">
+  <meta name="app-base" content="/">
+  <title>Wiki Trivio</title>
+  <script>
+    (function (l) {
+      if (l.search[1] === '/') {
+        var decoded = l.search.slice(1).split('&').map(function (s) {
+          return s.replace(/~and~/g, '&');
+        }).join('?');
+        window.history.replaceState(null, null, l.pathname.slice(0, -1) + decoded + l.hash);
+      }
+    }(window.location));
+  </script>
+  <link rel="stylesheet" href="/fonts.css">
+  <link rel="stylesheet" href="/app.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Перейти к содержимому</a>
+  <header class="mobile-header"><a href="/" class="mobile-logo" aria-label="Trivio — на главную"></a><button type="button" class="menu-toggle" aria-expanded="false" aria-controls="sidebar" aria-label="Открыть меню"><span></span><span></span></button></header>
+  <button class="menu-shade" aria-label="Закрыть меню" hidden></button>
+  <aside id="sidebar" class="sidebar" aria-label="Разделы базы знаний">
+    <a class="brand" href="/" aria-label="Trivio — на главную"></a>
+    <div class="navigation"></div>
+    <footer><a href="tel:+74950235900">+7(495)023-59-00</a><a href="mailto:hello@trivio.ru">hello@trivio.ru</a></footer>
+  </aside>
+  <main id="content" tabindex="-1"><p class="loading">Загружаем базу знаний…</p></main>
+  <div class="scroll-progress" role="scrollbar" aria-label="Прокрутка страницы" aria-controls="content" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0" hidden><div class="scroll-progress-fill"></div></div>
+  <dialog class="media-dialog" aria-label="Просмотр изображения" tabindex="-1"><div class="dialog-body"></div></dialog>
+  <noscript>Для переключения разделов включите JavaScript в браузере.</noscript>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

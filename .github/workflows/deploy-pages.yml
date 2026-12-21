@@ -1,0 +1,71 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Pages
+        id: pages
+        uses: actions/configure-pages@v5
+
+      - name: Prepare static site with Pages base path
+        env:
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
+        run: |
+          rm -rf _site
+          cp -R public _site
+          python3 - <<'PY'
+          import os, re
+          from pathlib import Path
+
+          base = (os.environ.get("BASE_PATH") or "").rstrip("/")
+          site = Path("_site")
+
+          if base:
+              segments = len([p for p in base.split("/") if p])
+              index_path = site / "index.html"
+              html = index_path.read_text(encoding="utf-8")
+              html = html.replace('<meta name="app-base" content="/">', f'<meta name="app-base" content="{base}/">')
+              html = html.replace('href="/fonts.css"', f'href="{base}/fonts.css"')
+              html = html.replace('href="/app.css"', f'href="{base}/app.css"')
+              html = html.replace('src="/app.js"', f'src="{base}/app.js"')
+              html = html.replace('href="/"', f'href="{base}/"')
+              index_path.write_text(html, encoding="utf-8")
+
+              not_found_path = site / "404.html"
+              nf = not_found_path.read_text(encoding="utf-8")
+              nf = re.sub(r"var pathSegmentsToKeep = \d+;", f"var pathSegmentsToKeep = {segments};", nf)
+              not_found_path.write_text(nf, encoding="utf-8")
+              print(f"Configured GitHub Pages subpath: {base}/ (segments={segments})")
+          else:
+              print("Configured GitHub Pages at root path: /")
+          PY
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "_site"
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
