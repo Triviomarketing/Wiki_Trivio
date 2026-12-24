@@ -1,4 +1,5 @@
 import { setupSmoothCorners } from './smooth-corners.js';
+import { mountHomeHero } from './home-hero.js';
 
 setupSmoothCorners();
 const main = document.querySelector('main');
@@ -41,7 +42,7 @@ progressRail.addEventListener('keydown',event=>{
   if(Object.hasOwn(positions,event.key)){event.preventDefault();window.scrollTo({top:positions[event.key],behavior:'instant'});}
 });
 let pages, menus, current, pageStyle, panel = 'main', lastFocus;
-let heroObserver;
+let heroCleanup;
 const BASE = (document.querySelector('meta[name="app-base"]')?.content || '/').replace(/\/?$/, '/');
 const BASE_PREFIX = BASE === '/' ? '' : BASE.slice(0, -1);
 const withBase = value => (
@@ -129,12 +130,7 @@ function stepGallery(gallery, delta) {
 function setupArticle() {
   const hero=current==='/' ? main.querySelector('.stretch-middle') : null;
   if(hero) {
-    const fitHero=()=>{
-      const image=hero.querySelector('.type-image');
-      if(!image) return;
-      image.style.setProperty('height',`${hero.getBoundingClientRect().height*.85}px`,'important');
-    };
-    heroObserver=new ResizeObserver(fitHero); heroObserver.observe(hero);fitHero();
+    heroCleanup = mountHomeHero(hero, withBase);
   }
   const title = [...main.querySelectorAll('.type-text .atom')].find(e => e.textContent.trim() === pages[current].title);
   if (title) { title.setAttribute('role','heading'); title.setAttribute('aria-level','1'); }
@@ -168,7 +164,7 @@ function setupArticle() {
 function render(path, {push=false, focus=false} = {}) {
   const parsed = new URL(path, location.origin);
   const dest = route(stripBase(parsed.pathname));
-  heroObserver?.disconnect(); heroObserver=undefined;
+  heroCleanup?.(); heroCleanup=undefined;
   current = dest;
   document.body.classList.toggle('home-page',dest==='/');
   if (push) history.pushState({},'',toUrl(dest)+parsed.hash);

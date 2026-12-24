@@ -17,6 +17,7 @@ export function setupSmoothCorners() {
     for (const element of active) element.classList.remove('smooth-corners');
     const shapes = [];
     for (const element of document.body.querySelectorAll('*')) {
+      if (element.closest('.hero-stage')) continue;
       const style = getComputedStyle(element);
       const radii = [style.borderTopLeftRadius, style.borderTopRightRadius,
         style.borderBottomRightRadius, style.borderBottomLeftRadius];
