@@ -1,23 +1,11 @@
 // Home page hero stage: flicker-free 2x-DPR Canvas diagonal alternating marquee
-// of bright, light-toned platform screenshots, plus bottom 3D card illustrations
-// rising from behind the lower card edge with ease-out.
+// of bright, light-toned platform screenshots with dynamic row coverage so tall
+// full-height containers never show empty corners.
 
 const THUMB_COUNT = 60;
-const ROW_COUNT = 9;
 const TILES_PER_ROW = 10;
 const ANGLE_RAD = (-35 * Math.PI) / 180;
-const SPEED_PX_PER_SEC = 15.5; // ~40% slower than 25.8 px/s, calm & smooth
-
-const HOME_CARDS = [
-  { selector: '.g1774969745142000012', variant: '1', file: '/assets/home-card-1.webp', delay: 100 },
-  { selector: '.g1774969745142000007', variant: '2', file: '/assets/home-card-2.webp', delay: 220 },
-  { selector: '.g1774969745142000002', variant: '3', file: '/assets/home-card-3.webp', delay: 340 }
-];
-
-// Build row sequences with coprime strides so neighboring rows never align duplicates.
-const ROW_INDICES = Array.from({ length: ROW_COUNT }, (_, r) =>
-  Array.from({ length: TILES_PER_ROW }, (_, c) => (r * 7 + c * 11) % THUMB_COUNT)
-);
+const SPEED_PX_PER_SEC = 15.5; // calm & smooth
 
 function makeRoundedTile(img, w, h, radius) {
   const c = document.createElement('canvas');
@@ -53,7 +41,6 @@ export function mountHomeHero(heroContainer, withBase) {
   const ctx = canvas.getContext('2d', { alpha: false });
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 
-  // Preload 48 light-toned thumbnails into rounded offscreen canvases
   const tiles = new Array(THUMB_COUNT).fill(null);
   let alive = true;
   let dirty = true;
@@ -87,8 +74,17 @@ export function mountHomeHero(heroContainer, withBase) {
   const resizeObserver = new ResizeObserver(resize);
   resizeObserver.observe(stage);
 
-  // Per-row initial phase offsets (in pixels) so every row begins mid-flow
-  const rowPhase = Array.from({ length: ROW_COUNT }, (_, r) => r * 173);
+  const rowCache = new Map();
+  const getRowSeq = (r) => {
+    let seq = rowCache.get(r);
+    if (!seq) {
+      seq = Array.from({ length: TILES_PER_ROW }, (_, c) =>
+        (((r * 7 + c * 11) % THUMB_COUNT) + THUMB_COUNT) % THUMB_COUNT
+      );
+      rowCache.set(r, seq);
+    }
+    return seq;
+  };
 
   let rafId = 0;
   let lastTime = 0;
@@ -132,16 +128,20 @@ export function mountHomeHero(heroContainer, withBase) {
       ctx.shadowOffsetX = 0;
       ctx.shadowOffsetY = 2;
 
-      const totalRowsH = ROW_COUNT * stepY - gap;
+      const halfRows = Math.ceil(halfSpanY / stepY) + 1;
+      const rowCount = halfRows * 2 + 1;
+      const totalRowsH = rowCount * stepY - gap;
       const startY = -totalRowsH / 2;
 
-      for (let r = 0; r < ROW_COUNT; r++) {
-        const y = startY + r * stepY;
+      for (let i = 0; i < rowCount; i++) {
+        const r = i - halfRows;
+        const y = startY + i * stepY;
         if (y + tileH < -halfSpanY || y > halfSpanY) continue;
 
-        const dir = r % 2 === 0 ? 1 : -1;
-        const shift = (((dir * elapsed * SPEED_PX_PER_SEC + rowPhase[r]) % period) + period) % period;
-        const seq = ROW_INDICES[r];
+        const dir = i % 2 === 0 ? 1 : -1;
+        const phase = (((r * 173) % period) + period) % period;
+        const shift = (((dir * elapsed * SPEED_PX_PER_SEC + phase) % period) + period) % period;
+        const seq = getRowSeq(r);
 
         // Start left of -halfSpanX and tile seamlessly past +halfSpanX (zero FP rounding)
         let x0 = -halfSpanX - period + shift;
@@ -177,40 +177,10 @@ export function mountHomeHero(heroContainer, withBase) {
 
   rafId = requestAnimationFrame(draw);
 
-  // Mount 3D illustrations inside the 3 bottom feature cards & animate up from bottom edge
-  const mainEl = heroContainer.closest('main');
-  const mountedArts = [];
-  for (const card of HOME_CARDS) {
-    const cardSurface = mainEl?.querySelector(`${card.selector} > .surface`);
-    if (!cardSurface) continue;
-    const art = document.createElement('div');
-    art.className = `home-card-art home-card-art--${card.variant}`;
-    art.setAttribute('aria-hidden', 'true');
-    art.innerHTML = `<div class="home-card-art-inner"><img src="${withBase(card.file)}" alt="" decoding="async"></div>`;
-    cardSurface.append(art);
-    mountedArts.push(art);
-
-    if (!reduced.matches) {
-      art.animate(
-        [
-          { transform: 'translate3d(0, 220px, 0)', opacity: 0 },
-          { transform: 'translate3d(0, 0, 0)', opacity: 1 }
-        ],
-        {
-          delay: card.delay,
-          duration: 850,
-          easing: 'ease-out',
-          fill: 'both'
-        }
-      );
-    }
-  }
-
   return () => {
     alive = false;
     if (rafId) cancelAnimationFrame(rafId);
     resizeObserver.disconnect();
     stage.remove();
-    mountedArts.forEach(el => el.remove());
   };
 }

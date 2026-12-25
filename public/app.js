@@ -21,7 +21,7 @@ function updateProgress() {
 }
 function scheduleProgress() {if(!progressFrame) progressFrame=requestAnimationFrame(updateProgress);}
 window.addEventListener('scroll',scheduleProgress,{passive:true});
-window.addEventListener('resize',scheduleProgress,{passive:true});
+window.addEventListener('resize',()=>{scheduleProgress();if(dialog.open&&!mediaPopupAllowed())closeMedia();},{passive:true});
 new ResizeObserver(scheduleProgress).observe(document.body);
 function seekProgress(event) {
   const box=progressRail.getBoundingClientRect();
@@ -99,7 +99,9 @@ function showPanel(id, focus = false) {
 function panelFor(path) {
   return menus.panels.find(p => p.id !== 'main' && p.items.some(i => i.href && route(i.href) === path))?.id || 'main';
 }
+const mediaPopupAllowed = () => matchMedia('(min-width: 960px)').matches;
 function showMedia(items) {
+  if (!mediaPopupAllowed()) return;
   const images=items?.filter(item=>item.type==='image');
   if (!images?.length) return;
   lastFocus = document.activeElement;
@@ -137,7 +139,24 @@ function setupArticle() {
   main.querySelectorAll('.gallery').forEach(g => {
     const slides = JSON.parse(g.dataset.slides || '[]');
     g.dataset.index = '0'; g.tabIndex = 0; g.setAttribute('role','button');
-    const counter = document.createElement('span'); counter.className = 'gallery-counter'; counter.setAttribute('aria-hidden','true'); g.append(counter);
+    const controls = document.createElement('div');
+    controls.className = 'gallery-controls';
+    controls.addEventListener('click', e => e.stopPropagation());
+    controls.addEventListener('keydown', e => e.stopPropagation());
+    const panel = g.closest('.gallery-panel');
+    const oldControlsGroup = panel?.querySelector('.group:has([data-action])');
+    if (oldControlsGroup) {
+      const prev = oldControlsGroup.querySelector('[data-action="prev-slide"]');
+      const next = oldControlsGroup.querySelector('[data-action="next-slide"]');
+      if (prev) controls.append(prev);
+      if (next) controls.append(next);
+      oldControlsGroup.remove();
+    }
+    const counter = document.createElement('span');
+    counter.className = 'gallery-counter';
+    counter.setAttribute('aria-hidden','true');
+    controls.append(counter);
+    g.append(controls);
     stepGallery(g,0);
     g.addEventListener('click', () => {
       const slide = slides[Number(g.dataset.index) || 0];
@@ -147,12 +166,11 @@ function setupArticle() {
   });
   main.querySelectorAll('[data-action]').forEach(control => {
     const run = () => {
-      const container = control.closest('.group')?.parentElement?.closest('.group') || main;
-      const g = container.querySelector('.gallery') || main.querySelector('.gallery');
+      const g = control.closest('.gallery') || control.closest('.gallery-panel')?.querySelector('.gallery') || main.querySelector('.gallery');
       stepGallery(g,control.dataset.action === 'next-slide' ? 1 : -1);
     };
-    control.addEventListener('click', run);
-    control.addEventListener('keydown', e => { if(e.key==='Enter'||e.key===' '){e.preventDefault();run();} });
+    control.addEventListener('click', e => { e.stopPropagation(); run(); });
+    control.addEventListener('keydown', e => { if(e.key==='Enter'||e.key===' '){e.preventDefault();e.stopPropagation();run();} });
   });
   // Every original image popup remains reachable with a keyboard.
   main.querySelectorAll('a[href^="#"]').forEach(a => {
