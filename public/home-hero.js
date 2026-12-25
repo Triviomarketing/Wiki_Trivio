@@ -1,27 +1,68 @@
 // Home page hero stage: flicker-free 2x-DPR Canvas diagonal alternating marquee
-// of bright, light-toned platform screenshots with dynamic row coverage so tall
-// full-height containers never show empty corners.
+// loaded from 2 WebP sprite atlases (2 HTTP requests instead of 60!) with
+// dynamic row coverage so tall full-height containers never show empty corners.
 
 const THUMB_COUNT = 60;
+const ATLAS_COUNT = 2;
+const ATLAS_COLS = 6;
+const ATLAS_ROWS = 5;
+const ATLAS_TILE_W = 440;
+const ATLAS_TILE_H = 248;
+const ATLAS_PER_SHEET = ATLAS_COLS * ATLAS_ROWS; // 30
+
 const TILES_PER_ROW = 10;
 const ANGLE_RAD = (-35 * Math.PI) / 180;
 const SPEED_PX_PER_SEC = 15.5; // calm & smooth
 
-function makeRoundedTile(img, w, h, radius) {
+// Module-level tile cache so returning to '/' paints on Frame 0 with zero reload.
+let cachedTiles = null;
+let atlasesStarted = false;
+const atlasListeners = new Set();
+
+function sliceRoundedTile(sheet, sx, sy, sw, sh, radius) {
   const c = document.createElement('canvas');
-  c.width = w;
-  c.height = h;
+  c.width = sw;
+  c.height = sh;
   const ctx = c.getContext('2d');
   ctx.beginPath();
-  ctx.roundRect(0, 0, w, h, radius);
+  ctx.roundRect(0, 0, sw, sh, radius);
   ctx.closePath();
   ctx.clip();
-  ctx.drawImage(img, 0, 0, w, h);
-  // Subtle 1px hairline border so bright UI edges stay crisp on pure white
+  ctx.drawImage(sheet, sx, sy, sw, sh, 0, 0, sw, sh);
   ctx.strokeStyle = 'rgba(15, 23, 42, 0.045)';
   ctx.lineWidth = 2;
   ctx.stroke();
   return c;
+}
+
+function ensureAtlases(withBase) {
+  if (!cachedTiles) cachedTiles = new Array(THUMB_COUNT).fill(null);
+  if (atlasesStarted) return cachedTiles;
+  atlasesStarted = true;
+
+  for (let a = 0; a < ATLAS_COUNT; a++) {
+    const img = new Image();
+    img.decoding = 'async';
+    if (a === 0) img.fetchPriority = 'high';
+    img.onload = () => {
+      for (let k = 0; k < ATLAS_PER_SHEET; k++) {
+        const r = Math.floor(k / ATLAS_COLS);
+        const c = k % ATLAS_COLS;
+        const idx = a * ATLAS_PER_SHEET + k;
+        cachedTiles[idx] = sliceRoundedTile(
+          img,
+          c * ATLAS_TILE_W,
+          r * ATLAS_TILE_H,
+          ATLAS_TILE_W,
+          ATLAS_TILE_H,
+          10
+        );
+      }
+      atlasListeners.forEach(fn => fn());
+    };
+    img.src = withBase(`/assets/hero-atlas-${a}.webp`);
+  }
+  return cachedTiles;
 }
 
 export function mountHomeHero(heroContainer, withBase) {
@@ -40,21 +81,12 @@ export function mountHomeHero(heroContainer, withBase) {
 
   const ctx = canvas.getContext('2d', { alpha: false });
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const tiles = ensureAtlases(withBase);
 
-  const tiles = new Array(THUMB_COUNT).fill(null);
   let alive = true;
   let dirty = true;
-
-  for (let i = 0; i < THUMB_COUNT; i++) {
-    const img = new Image();
-    img.decoding = 'async';
-    img.onload = () => {
-      if (!alive) return;
-      tiles[i] = makeRoundedTile(img, 536, 302, 12);
-      dirty = true;
-    };
-    img.src = withBase(`/assets/hero-thumbs/t${String(i).padStart(2, '0')}.webp?v=3`);
-  }
+  const onAtlasReady = () => { dirty = true; };
+  atlasListeners.add(onAtlasReady);
 
   let width = 0;
   let height = 0;
@@ -108,7 +140,6 @@ export function mountHomeHero(heroContainer, withBase) {
       const stepY = tileH + gap;
       const period = TILES_PER_ROW * stepX;
 
-      // Exact rotated bounds covering the viewport with comfortable margin
       const cosA = Math.abs(Math.cos(ANGLE_RAD));
       const sinA = Math.abs(Math.sin(ANGLE_RAD));
       const halfSpanX = (width * cosA + height * sinA) / 2 + stepX;
@@ -122,7 +153,6 @@ export function mountHomeHero(heroContainer, withBase) {
       ctx.translate(width / 2, height / 2);
       ctx.rotate(ANGLE_RAD);
 
-      // Subtle, crisp shadow that never muddies the pure white background
       ctx.shadowColor = 'rgba(15, 23, 42, 0.06)';
       ctx.shadowBlur = 10;
       ctx.shadowOffsetX = 0;
@@ -143,7 +173,6 @@ export function mountHomeHero(heroContainer, withBase) {
         const shift = (((dir * elapsed * SPEED_PX_PER_SEC + phase) % period) + period) % period;
         const seq = getRowSeq(r);
 
-        // Start left of -halfSpanX and tile seamlessly past +halfSpanX (zero FP rounding)
         let x0 = -halfSpanX - period + shift;
         let firstSlot = 0;
         while (x0 + stepX < -halfSpanX) {
@@ -155,14 +184,11 @@ export function mountHomeHero(heroContainer, withBase) {
           const x = x0 + k * stepX;
           if (x > halfSpanX) break;
           const slot = (firstSlot + k) % TILES_PER_ROW;
-          const tileCanvas = tiles[seq[slot]];
+          const idx = seq[slot];
+          // Fall back to atlas-0 tile while atlas-1 is arriving so zero blanks ever appear
+          const tileCanvas = tiles[idx] || tiles[idx % ATLAS_PER_SHEET];
           if (tileCanvas) {
             ctx.drawImage(tileCanvas, x, y, tileW, tileH);
-          } else {
-            ctx.fillStyle = '#ffffff';
-            ctx.beginPath();
-            ctx.roundRect(x, y, tileW, tileH, 6);
-            ctx.fill();
           }
         }
       }
@@ -179,6 +205,7 @@ export function mountHomeHero(heroContainer, withBase) {
 
   return () => {
     alive = false;
+    atlasListeners.delete(onAtlasReady);
     if (rafId) cancelAnimationFrame(rafId);
     resizeObserver.disconnect();
     stage.remove();
