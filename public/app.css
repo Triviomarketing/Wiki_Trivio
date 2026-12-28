@@ -116,15 +116,18 @@ body:has(.scroll-progress:not([hidden])) main{width:calc(100vw - var(--sidebar) 
 /* Uniform 10px spacing between sibling cards inside the home page card row. */
 #content .s1774969745142000001{column-gap:var(--gap)!important;row-gap:var(--gap)!important}
 
-/* Home page welcome header (2-line title, left-aligned subtitle, pill CTA) & full-height diagonal screenshot marquee */
+/* Home page welcome card (full-height white card with header + inset gray diagonal screenshot marquee) */
 .home-page #content .g1774970542522000001{display:none!important}
-.home-page #content .stretch-middle{flex:1 1 0!important;height:auto!important;min-height:240px!important;display:flex!important;flex-direction:column!important}
-.home-page #content .stretch-middle>.surface{flex:1 1 0!important;height:100%!important;min-height:0!important;background:#fff!important;background-image:none!important;overflow:hidden!important;padding:0!important}
+.home-page #content .hero-header-v1{flex:1 1 0!important;height:100%!important;min-height:0!important;display:flex!important;flex-direction:column!important}
+.home-page #content .hero-header-v1>.surface{display:flex!important;flex-direction:column!important;align-items:stretch!important;justify-content:flex-start!important;row-gap:0!important;column-gap:0!important;padding:10px!important;flex:1 1 0!important;height:100%!important;min-height:0!important}
+.home-page #content .hero-header-v1>.surface>*{margin:0!important}
+.home-page #content .hero-header-top{display:flex;flex-direction:row;align-items:stretch;justify-content:space-between;column-gap:32px;padding:20px 20px 30px 20px;flex-shrink:0;width:100%}
+.home-page #content .stretch-middle{flex:1 1 0!important;width:100%!important;height:auto!important;min-height:240px!important;display:flex!important;flex-direction:column!important;position:relative!important}
+.home-page #content .stretch-middle>.surface{flex:1 1 0!important;height:100%!important;min-height:0!important;border-radius:10px!important;background:#f5f5f7!important;background-image:none!important;overflow:hidden!important;padding:0!important}
 .home-page #content .stretch-middle .type-image{display:none!important}
-.hero-stage{position:absolute;inset:0;overflow:hidden;pointer-events:none;user-select:none;background:#fff!important}
+.hero-stage{position:absolute;inset:0;overflow:hidden;pointer-events:none;user-select:none;background:#f5f5f7!important}
 .hero-marquee-canvas{display:block;width:100%;height:100%}
 
-.home-page #content .hero-header-v1>.surface{display:flex!important;flex-direction:row!important;align-items:stretch!important;justify-content:space-between!important;column-gap:32px!important;padding:30px!important;min-height:0!important}
 .home-page #content .hero-header-left{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;row-gap:20px;min-width:0;flex:1 1 auto}
 .home-page #content .hero-header-right{display:flex;flex-direction:column;align-items:flex-end;justify-content:space-between;row-gap:20px;flex-shrink:0}
 .home-page #content .hero-header-v1 .e1771323897458000039{position:relative!important;top:auto!important;left:auto!important;width:auto!important;height:auto!important;margin:-5px 0 0 0!important}
@@ -136,23 +139,26 @@ body:has(.scroll-progress:not([hidden])) main{width:calc(100vw - var(--sidebar) 
 .start-learning-btn:hover{background:#0048d9}
 
 @media(max-width:1799px){
- .home-page #content .hero-header-v1>.surface{padding:30px!important;min-height:0!important}
+ .home-page #content .hero-header-top{padding:20px 20px 30px 20px}
  .home-page #content .hero-header-v1 .e1771321820132000004{max-width:440px!important}
  .home-page #content .hero-header-v1 .e1771321820132000004 .atom{font-size:15px!important}
  .start-learning-btn{font-size:15px;padding:14px 26px}
 }
 @media(max-width:1199px){
- .home-page #content .hero-header-v1>.surface{padding:24px!important;min-height:0!important}
+ .home-page #content .hero-header-top{padding:14px 14px 24px 14px}
  .home-page #content .hero-header-v1 .e1771321820132000004{max-width:360px!important}
  .home-page #content .hero-header-v1 .e1771321820132000004 .atom{font-size:14px!important}
  .start-learning-btn{font-size:14px;padding:12px 22px;border-radius:9999px!important}
 }
 @media(max-width:959px){
- .home-page #content .hero-header-v1>.surface{flex-direction:column!important;align-items:stretch!important;row-gap:16px!important;padding:20px!important;min-height:0!important}
+ .home-page #content .hero-header-top{flex-direction:column;align-items:stretch;row-gap:16px;padding:10px 10px 20px 10px}
  .home-page #content .hero-header-v1 .e1771323897458000039{margin:0!important}
  .home-page #content .hero-header-v1 .e1771255942212{display:none!important}
  .home-page #content .hero-header-right{flex-direction:row!important;align-items:center!important;justify-content:flex-start!important}
  .home-page #content .hero-header-v1 .e1771321820132000004{max-width:100%!important}
+}
+@media(max-width:639px){
+ .home-page #content .stretch-middle{min-height:160px!important}
 }
 
 /* Inner page top header card: title top-left, left-aligned description 20px below, "База знаний" top-right, equal 30px padding. */

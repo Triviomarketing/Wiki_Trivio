@@ -146,7 +146,7 @@ export function mountHomeHero(heroContainer, withBase) {
       const halfSpanY = (width * sinA + height * cosA) / 2 + stepY;
 
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      ctx.fillStyle = '#ffffff';
+      ctx.fillStyle = '#f5f5f7';
       ctx.fillRect(0, 0, width, height);
 
       ctx.save();
