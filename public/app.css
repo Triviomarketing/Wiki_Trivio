@@ -167,22 +167,36 @@ body:not(.home-page) #content .g1772619461780000003>.surface{display:flex!import
 body:not(.home-page) #content .g1772620010908000001{position:relative!important;top:auto!important;left:auto!important;width:auto!important;height:auto!important;flex-shrink:0!important;margin:0!important}
 body:not(.home-page) #content .g1772620010908000001>.surface{display:flex!important;justify-content:flex-end!important;align-items:flex-start!important;width:auto!important;height:auto!important;padding:0!important}
 body:not(.home-page) #content .g1772619461780000003 .e1771255942212{position:relative!important;top:auto!important;left:auto!important;width:auto!important;height:auto!important;margin:0!important}
-body:not(.home-page) #content .g1772619461780000003 .e1771255942212 .atom{white-space:nowrap!important}
+body:not(.home-page) #content .g1772619461780000003 .e1771255942212 .atom{white-space:nowrap!important;font-size:16px!important}
 body:not(.home-page) #content .g1772619366951000001{position:relative!important;top:auto!important;left:auto!important;flex:1 1 auto!important;min-width:0!important;width:auto!important;height:auto!important;margin:0!important}
 body:not(.home-page) #content .g1772619366951000001>.surface{display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:flex-start!important;row-gap:20px!important;column-gap:0!important;padding:0!important;height:auto!important}
 body:not(.home-page) #content .g1772619461780000003 .e1771323897458000039{position:relative!important;top:auto!important;left:auto!important;width:auto!important;max-width:100%!important;height:auto!important;margin:-5px 0 0 0!important}
-body:not(.home-page) #content .g1772619461780000003 .e1771323897458000039 .atom{line-height:1.05!important;text-align:left!important}
+body:not(.home-page) #content .g1772619461780000003 .e1771323897458000039 .atom{line-height:1.05!important;text-align:left!important;font-size:60px!important}
 body:not(.home-page) #content .g1772619461780000003 .e1771321820132000004{position:relative!important;top:auto!important;left:auto!important;width:auto!important;max-width:640px!important;height:auto!important;text-align:left!important;margin:0!important}
-body:not(.home-page) #content .g1772619461780000003 .e1771321820132000004 .atom{text-align:left!important;line-height:1.4!important}
+body:not(.home-page) #content .g1772619461780000003 .e1771321820132000004 .atom{text-align:left!important;line-height:1.4!important;font-size:16px!important}
+body:not(.home-page) #content .e1771327877437000068 .atom{font-size:16px!important}
+@media(max-width:1799px){
+ body:not(.home-page) #content .g1772619461780000003 .e1771255942212 .atom{font-size:13px!important}
+ body:not(.home-page) #content .g1772619461780000003 .e1771323897458000039 .atom{font-size:55px!important}
+ body:not(.home-page) #content .g1772619461780000003 .e1771321820132000004 .atom{font-size:14px!important}
+ body:not(.home-page) #content .e1771327877437000068 .atom{font-size:14px!important}
+}
 @media(max-width:1199px){
  body:not(.home-page) #content .g1772619461780000003>.surface{padding:24px!important}
+ body:not(.home-page) #content .g1772619461780000003 .e1771323897458000039 .atom{font-size:45px!important}
+ body:not(.home-page) #content .e1771327877437000068 .atom{font-size:12px!important}
 }
 @media(max-width:959px){
  body:not(.home-page) #content .g1772619461780000003>.surface{flex-direction:column!important;row-gap:12px!important;padding:20px!important}
  body:not(.home-page) #content .g1772620010908000001{display:none!important}
  body:not(.home-page) #content .g1772619366951000001>.surface{row-gap:14px!important}
  body:not(.home-page) #content .g1772619461780000003 .e1771323897458000039{margin:0!important}
+ body:not(.home-page) #content .g1772619461780000003 .e1771323897458000039 .atom{font-size:30px!important}
  body:not(.home-page) #content .g1772619461780000003 .e1771321820132000004{max-width:100%!important}
+}
+@media(max-width:479px){
+ body:not(.home-page) #content .g1772619461780000003 .e1771323897458000039 .atom{font-size:25px!important}
+ body:not(.home-page) #content .e1771327877437000068 .atom{font-size:14px!important}
 }
 
 /* Short inner pages: stretch the last white content card to fill remaining viewport height so "Следующий раздел" sits flush at the bottom. */
