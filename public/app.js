@@ -1,5 +1,4 @@
 import { setupSmoothCorners } from './smooth-corners.js';
-import { mountHomeHero } from './home-hero.js';
 
 setupSmoothCorners();
 const main = document.querySelector('main');
@@ -48,7 +47,6 @@ let pageManifest = {};
 const pageCache = new Map();
 const pageInflight = new Map();
 let menus, current, pageStyle, panel = 'main', lastFocus;
-let heroCleanup;
 let renderToken = 0;
 
 const BASE = (document.querySelector('meta[name="app-base"]')?.content || '/').replace(/\/?$/, '/');
@@ -159,10 +157,6 @@ function stepGallery(gallery, delta) {
   gallery.setAttribute('aria-label', `Скриншот ${i + 1} из ${slides.length}. Открыть изображение`);
 }
 function setupArticle(page) {
-  const hero = current === '/' ? main.querySelector('.stretch-middle') : null;
-  if (hero) {
-    heroCleanup = mountHomeHero(hero, withBase);
-  }
   const title = [...main.querySelectorAll('.type-text .atom')].find(e => e.textContent.trim() === page.title);
   if (title) { title.setAttribute('role', 'heading'); title.setAttribute('aria-level', '1'); }
   main.querySelectorAll('.gallery').forEach(g => {
@@ -216,7 +210,6 @@ async function render(path, { push = false, focus = false } = {}) {
   closeMenu();
 
   if (!pageManifest[dest]) {
-    heroCleanup?.(); heroCleanup = undefined;
     current = dest;
     document.body.classList.remove('home-page');
     main.innerHTML = `<div class="error-state"><h1>Раздел не найден</h1><p>Выберите нужный раздел в меню.</p><a href="${toUrl('/')}">На главную</a></div>`;
@@ -236,7 +229,6 @@ async function render(path, { push = false, focus = false } = {}) {
   }
   if (token !== renderToken) return;
 
-  heroCleanup?.(); heroCleanup = undefined;
   current = dest;
   document.body.classList.toggle('home-page', dest === '/');
   if (dialog.open) closeMedia();
