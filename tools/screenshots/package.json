@@ -1,0 +1,20 @@
+{
+  "name": "wiki-trivio-screenshots",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "login": "node login.mjs https://front.cloud.trivio.ru",
+    "record": "node record.mjs https://front.cloud.trivio.ru/desktop/info",
+    "record:real": "node record.mjs https://front.cloud.trivio.ru/desktop/info --real",
+    "capture": "node capture.mjs",
+    "capture:resume": "node capture.mjs --resume",
+    "capture:list": "node capture.mjs --list",
+    "capture:apply": "node capture.mjs --apply",
+    "apply": "node apply.mjs",
+    "catalog": "python3 build-catalog.py"
+  },
+  "dependencies": {
+    "playwright": "^1.50.0",
+    "sharp": "^0.35.6"
+  }
+}

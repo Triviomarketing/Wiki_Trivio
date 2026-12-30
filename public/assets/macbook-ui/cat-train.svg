@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame" opacity="0.7">
+<path id="Vector" d="M6.66667 2.58333V5.83333C6.66667 6.71739 7.01786 7.56524 7.64298 8.19036C8.2681 8.81548 9.11594 9.16667 10 9.16667C10.8841 9.16667 11.7319 8.81548 12.357 8.19036C12.9821 7.56524 13.3333 6.71739 13.3333 5.83333V2.58333" stroke-width="1.67" stroke-linecap="round" stroke-linejoin="round" stroke="#8394A7"/>
+<path id="Vector_2" d="M7.5 12.5L6.66667 11.6667" stroke-width="1.67" stroke-linecap="round" stroke-linejoin="round" stroke="#8394A7"/>
+<path id="Vector_3" d="M12.5 12.5L13.3333 11.6667" stroke-width="1.67" stroke-linecap="round" stroke-linejoin="round" stroke="#8394A7"/>
+<path id="Vector_4" d="M7.5 15.8333C5.16667 15.8333 3.33333 14 3.33333 11.6667V8.33333C3.33333 6.56522 4.03571 4.86953 5.28595 3.61929C6.5362 2.36905 8.23189 1.66667 10 1.66667C11.7681 1.66667 13.4638 2.36905 14.714 3.61929C15.9643 4.86953 16.6667 6.56522 16.6667 8.33333V11.6667C16.6667 14 14.8333 15.8333 12.5 15.8333H7.5Z" stroke-width="1.67" stroke-linecap="round" stroke-linejoin="round" stroke="#8394A7"/>
+<path id="Vector_5" d="M6.66667 15.8333L5 18.3333" stroke-width="1.67" stroke-linecap="round" stroke-linejoin="round" stroke="#8394A7"/>
+<path id="Vector_6" d="M13.3333 15.8333L15 18.3333" stroke-width="1.67" stroke-linecap="round" stroke-linejoin="round" stroke="#8394A7"/>
+</g>
+</svg>

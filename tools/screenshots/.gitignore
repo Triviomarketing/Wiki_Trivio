@@ -1,0 +1,6 @@
+auth.json
+node_modules/
+output/
+images/
+catalog.html
+.DS_Store

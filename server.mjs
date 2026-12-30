@@ -19,7 +19,7 @@ const server = http.createServer(async(req,res)=>{
    if(path.extname(requested)) {res.writeHead(404);res.end('Not found');return;}
    file=path.join(root,'index.html');info=await stat(file);
   }
-  const headers={'Content-Type':types[path.extname(file).toLowerCase()]||'application/octet-stream','Cache-Control':file.includes('/assets/')?'public, max-age=86400':'no-cache','Accept-Ranges':'bytes','X-Content-Type-Options':'nosniff'};
+  const headers={'Content-Type':types[path.extname(file).toLowerCase()]||'application/octet-stream','Cache-Control':'no-cache, no-store, must-revalidate','Accept-Ranges':'bytes','X-Content-Type-Options':'nosniff'};
   let start=0,end=info.size-1,status=200;
   if(req.headers.range){
     const m=/^bytes=(\d*)-(\d*)$/.exec(req.headers.range);

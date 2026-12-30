@@ -51,27 +51,38 @@ let renderToken = 0;
 
 const BASE = (document.querySelector('meta[name="app-base"]')?.content || '/').replace(/\/?$/, '/');
 const BASE_PREFIX = BASE === '/' ? '' : BASE.slice(0, -1);
-const withBase = value => (
-  BASE_PREFIX && typeof value === 'string' && value.startsWith('/') && !value.startsWith('//') && value !== BASE_PREFIX && !value.startsWith(BASE)
-    ? BASE_PREFIX + value
+const ASSET_VER = '20261230b';
+const bustAsset = value => (
+  typeof value === 'string' && value.includes('/assets/') && !value.includes('?v=')
+    ? `${value}?v=${ASSET_VER}`
     : value
 );
+const withBase = value => {
+  const prefixed = BASE_PREFIX && typeof value === 'string' && value.startsWith('/') && !value.startsWith('//') && value !== BASE_PREFIX && !value.startsWith(BASE)
+    ? BASE_PREFIX + value
+    : value;
+  return bustAsset(prefixed);
+};
 const stripBase = pathname => (
   BASE_PREFIX && (pathname === BASE_PREFIX || pathname.startsWith(BASE))
     ? pathname.slice(BASE_PREFIX.length) || '/'
     : pathname
 );
 const toUrl = dest => (BASE_PREFIX + dest) || '/';
-const rewriteMarkup = html => (
-  BASE_PREFIX
+const rewriteMarkup = html => {
+  let out = BASE_PREFIX
     ? html
         .replace(/((?:href|src)=["'])\/(?!\/)/g, `$1${BASE_PREFIX}/`)
         .replace(/(url\(["']?)\/(?!\/)/g, `$1${BASE_PREFIX}/`)
-    : html
-);
-const rewriteCss = css => (
-  BASE_PREFIX ? css.replace(/(url\(["']?)\/(?!\/)/g, `$1${BASE_PREFIX}/`) : css
-);
+    : html;
+  out = out.replace(/(\/assets\/[^"')\s?]+)(?!\?v=)/g, `$1?v=${ASSET_VER}`);
+  return out;
+};
+const rewriteCss = css => {
+  let out = BASE_PREFIX ? css.replace(/(url\(["']?)\/(?!\/)/g, `$1${BASE_PREFIX}/`) : css;
+  out = out.replace(/(\/assets\/[^"')\s?]+)(?!\?v=)/g, `$1?v=${ASSET_VER}`);
+  return out;
+};
 const aliases = { '/wiki': '/', '/main': '/' };
 const route = path => aliases[path.toLowerCase().replace(/\/$/, '') || '/'] || path.toLowerCase().replace(/\/$/, '') || '/';
 
@@ -137,6 +148,7 @@ function showMedia(items) {
     const el = document.createElement('img');
     el.src = withBase(item.src);
     el.alt = 'Скриншот платформы Trivio';
+    el.draggable = false;
     dialogBody.append(el);
   }
   if (!dialog.open) dialog.showModal();
@@ -200,6 +212,9 @@ function setupArticle(page) {
       if (!a.textContent.trim()) a.setAttribute('aria-label', 'Увеличить скриншот');
     }
   });
+  main.querySelectorAll('img, .my-screenshot a').forEach(el => {
+    el.draggable = false;
+  });
 }
 
 async function render(path, { push = false, focus = false } = {}) {
@@ -256,6 +271,10 @@ function openMenu() { sidebar.classList.add('open'); shade.hidden = false; shade
 toggle.addEventListener('click', () => sidebar.classList.contains('open') ? closeMenu() : openMenu());
 shade.addEventListener('click', closeMenu);
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
+document.addEventListener('dragstart', e => {
+  const target = e.target instanceof Element ? e.target : e.target?.parentElement;
+  if (target?.closest('img, .my-screenshot, .gallery, .media-dialog')) e.preventDefault();
+});
 document.addEventListener('click', e => {
   const a = e.target.closest('a[href]');
   if (!a || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || a.target === '_blank' || a.hasAttribute('download')) return;
